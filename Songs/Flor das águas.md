@@ -110,6 +110,9 @@ Aqui dentro da verdade
 * https://open.spotify.com/track/7C1r39GEPZqXXpURtu6oXE
 * https://open.spotify.com/track/7Mp5P8F75ZHD9ZINhOCI03
 * https://www.youtube.com/watch?v=pLMagzEgifc
+* https://www.scribd.com/document/399105771/Flor-Das-Aguas-Marco-Pereira-pdf
+
+
 
 
 
